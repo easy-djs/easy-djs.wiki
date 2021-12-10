@@ -1,1 +1,1 @@
-Welcome to the easy-djs wiki!
+https://easy-d.js.org
